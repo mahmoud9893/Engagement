@@ -3,7 +3,8 @@
 const MUSIC_FILE = "assets/music.mp3"; // Add your chosen MP3 at this exact path.
 
 // Paste your deployed Google Apps Script Web App URL here to activate Google Sheets RSVP.
-const RSVP_ENDPOINT = "https://script.google.com/macros/s/AKfycbxh6ARhdu3aEIgODQkgf7yP5gh99Lm1Vg6FCIc-B5zrmgsUvAvP-ZDdv0mEmx9HyZST/exec";
+const RSVP_ENDPOINT = "https://script.google.com/macros/s/AKfycbzVaQ_WNZiwbv8OKysCk0cCusIl7R4jmhOsBrO5CQ1CIldSASZxmohcge_FExI16dyW/exec";
+
 
 const opening = document.getElementById("opening");
 const siteContent = document.getElementById("siteContent");
